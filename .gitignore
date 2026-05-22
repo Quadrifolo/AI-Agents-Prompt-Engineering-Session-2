@@ -1,0 +1,46 @@
+# .gitignore
+
+## Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+## Keys & Secrets
+.env
+.env.local
+*.pem
+
+## Node
+node_modules/
+
+## Editor
+.DS_Store
+.vscode/
+.idea/
+
+## Outputs
+output/
+drafts/*.txt
+*.log
+
+## Cache
+.cache/
+.venv/
+.venv3/
+
+## Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+## Experiments
+experiments/
+notebooks/
+
+## Misc
+*.swp
+*.swo
+*.tmp
